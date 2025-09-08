@@ -1,0 +1,22 @@
+.attendencebox{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+table{
+    width: 70%;
+    /* border: 2px solid black; */
+}
+.column{
+    width:25% ;
+}
+.row{
+    box-shadow: 0px 0px 1.5px black;
+    border-collapse: collapse;
+    
+}
+.heading{
+    font-weight: bold;
+    color: rgb(4, 92, 92);
+}

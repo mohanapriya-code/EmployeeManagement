@@ -1,0 +1,37 @@
+.container{
+    background-color: rgb(211, 143, 154);
+    width: 100%;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.innerbox{
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+.innerbox button{
+    width: 250px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background-color: navy;
+    color: white;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    font-size: large;
+    box-shadow: 0px 0px 5px yellow;
+}
+.innerbox button:hover{
+    box-shadow: 0px 0px 10px white;
+}
+@media screen and (max-width:530px) {
+    .innerbox{
+        flex-direction: column;
+    }
+}

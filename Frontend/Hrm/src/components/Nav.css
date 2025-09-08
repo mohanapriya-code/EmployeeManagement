@@ -1,0 +1,21 @@
+.NavContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+    background-color: rgb(143, 168, 168);
+    color: rgb(2, 2, 85);
+}
+.NavIcon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    font-size: large;
+}
+@media screen and (max-width:530px){
+    .NavContainer h1{
+     display: none;
+    }
+}

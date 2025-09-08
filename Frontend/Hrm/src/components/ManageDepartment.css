@@ -1,0 +1,35 @@
+.departmentadd{
+    width: 20%;
+    justify-self: center;
+}
+.departmentadd button{
+    width: 80%;
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+button{
+    font-size: 20px;
+}
+.secondbtn{
+    margin-top: 10px;
+    background-color: rgb(211, 23, 9);
+}
+table{
+    font-size: 22px;
+}
+.table{
+    margin-left: 100px;
+    justify-self: center;
+}
+.table td{
+    width: 250px;
+}
+@media screen and (max-width:530px){
+    .departmentadd{
+        width: 100%;
+    }
+    .table{
+        margin: 0;
+    }
+}

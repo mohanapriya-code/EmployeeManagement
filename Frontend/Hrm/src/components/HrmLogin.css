@@ -1,0 +1,129 @@
+.hrmContainer{
+    width: 100%;
+    background-color: rgb(199, 176, 199);
+    display: flex;
+    gap: 20px;
+    height: 100%;
+}
+.section{
+    height: 100vh;
+    width: 100%;
+}
+.setting{
+    font-size: 30px;
+    position: relative;
+    left: 95%;
+    top: 15px;
+}
+.total{
+    width: 100%;
+    background-image: linear-gradient(rgb(86, 86, 150),rgb(178, 178, 206));
+    height: 50px;
+    font-size: large;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    color: navy;
+    font-weight: bold;
+    align-items: center;
+}
+.left{
+    background-color: silver;
+    padding: 20px;
+    width: 25%;
+    color: rgb(155, 0, 39);
+    font-size: large;
+    font-weight: bold;
+    cursor: pointer;
+}
+.label{
+    display: none;
+}
+.checks{
+    display: none;
+}
+.sub p{
+    margin-top: 40px;
+}
+.right{
+    width: 100%;
+}
+.group-btn{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    column-gap: 50px;
+    row-gap: 50px;
+    padding: 100px;
+}
+.group-btn button{
+    width: 250px;
+    height: 80px;
+    border: none;
+    background-color: rgb(151, 204, 130);
+    font-size:18px;
+    border-radius: 10px;
+    font-weight: bold;
+    border: 2px solid rgb(223, 151, 157);
+    cursor: pointer;
+}
+.group-btn button:hover {
+    background-color: salmon;
+}
+.pending h3{
+    width: 100%;
+    background-color: goldenrod;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0px 10px 0px;
+}
+.pending table{
+    width: 100%;
+}
+.pending tr{
+    box-shadow: 0px 0px 5px 0px gray;
+}
+@media screen and (max-width:530px){
+    .pending{
+        overflow-x: scroll;
+    }
+    .label{
+        position: absolute;
+        top: 30px;
+        left: 30px;
+        display: block;
+        font-size: large;
+    }
+    .left{
+        position: absolute;
+        left: -100%;
+        transition: 1s;
+        width: 100%;
+        height: 100vh;
+        z-index: 10000px;
+        padding: 0;
+    }
+    .sub p{
+        text-align: center;
+    }
+    .checks:checked ~ .left{
+        top: 70px;
+        left: 0;
+    }
+  .group-btn{
+    grid-template-columns: repeat(1,1fr);
+    padding: 0;
+    padding-left: 60px;
+    margin-top: 20px;
+  }
+  .hrmContainer{
+    gap: 0;
+    height: 100vh;
+  }
+  .setting{
+    position: relative;
+    left: 90%;
+    top: 15px;
+  }
+}

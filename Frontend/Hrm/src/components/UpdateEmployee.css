@@ -1,0 +1,54 @@
+h2{
+    text-align: center;
+    padding: 30px 0px 20px 0px;
+}
+.innerContainer{
+    width: 70%;
+    justify-self: center;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 40px;
+}
+.innerContainer input{
+    width: 250px;
+    border: none;
+    border-bottom: 1px solid black;
+    text-align: center;
+    font-size: 22px;
+}
+.values{
+    width: 70%;
+    margin-left: 100px;
+    display: grid;
+    font-size: 23px;
+    grid-template-columns: repeat(2,1fr);
+}
+.butn{
+    width: 50%;
+    margin-left: 150px;
+    height: 50px;
+    color: black;
+    background-color: green;
+    border: none;
+    font-size: 20px;
+}
+@media screen and (max-width:530px) {
+    .innerContainer{
+        width: 100%;
+        padding: 10px 0px 0px 10px;
+        margin: 0;
+    }
+    .values{
+        grid-template-columns: repeat(1,1fr);
+        margin-left: 30px;
+    }
+    .innerContainer input{
+        width: 100%;
+    }
+    .butn{
+        width: 90%;
+        margin-left: 10px;
+        padding: 0;
+    }
+}
