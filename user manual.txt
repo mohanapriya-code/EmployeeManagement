@@ -1,0 +1,6 @@
+Employee Portal:
+employee name:ravi and ID: 1
+
+Hr Portal:
+
+HR id: 1, Hr name:ravi
